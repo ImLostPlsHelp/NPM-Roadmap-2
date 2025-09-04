@@ -1,0 +1,3 @@
+# Second assignment for "External Packages" checkpoint
+
+Install the (micromodal library)[https://micromodal.vercel.app/#introduction]. Create a button on the page clicking which should open a modal and let the user select a timezone from a dropdown. Once the user selects a timezone, the modal should close and the time on the page should be updated to show the time in the selected timezone. (Here is the sample design for the modal)[https://imgur.com/a/vFY6Sdl].
