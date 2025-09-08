@@ -14,8 +14,8 @@
   bottom: 0;
   background: rgba(0,0,0,0.6);
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: center; /* Center secara horizontal */
+  align-items: center; /* Center secara vertical */
 }
 
 .modal__container {
@@ -45,6 +45,7 @@
 }
 
 .modal__close {
+  color: black;
   background: transparent;
   border: 0;
 }
